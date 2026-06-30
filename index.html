@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ÁMOS Galerie</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <main class="app-container">
+        <header class="app-main-header">
+            <button id="back-btn" class="btn-back hidden" type="button">Zpět</button>
+            <h1 id="app-gallery-title">ÁMOS Galerie</h1>
+        </header>
+
+        <section id="grid-view" class="view active">
+            <div id="dynamic-grid" class="countries-grid"></div>
+        </section>
+
+        <section id="detail-view" class="view">
+            <div class="detail-content">
+                <div class="main-photo-card">
+                    <div class="main-photo-wrapper">
+                        <button id="prev-photo-btn" class="nav-arrow-btn prev" type="button" aria-label="Předchozí fotografie">
+                            <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M21 6 11 16l10 10"/></svg>
+                        </button>
+                        <button id="next-photo-btn" class="nav-arrow-btn next" type="button" aria-label="Další fotografie">
+                            <svg viewBox="0 0 32 32" aria-hidden="true"><path d="m11 6 10 10-10 10"/></svg>
+                        </button>
+                        <img id="main-display-img" src="" alt="Zobrazená fotografie">
+                    </div>
+                    <div class="main-photo-caption-box">
+                        <p id="main-display-caption"></p>
+                    </div>
+                </div>
+
+                <div class="thumbnails-wrapper-row">
+                    <div class="thumbnails-section-label">Fotografie v albu:</div>
+                    <div id="thumbnails-container" class="thumbnails-container"></div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="gallery-api.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
